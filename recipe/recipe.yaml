@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.20.1"
+  version: "0.20.2"
 
 package:
   name: anycorn
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/a/anycorn/anycorn-${{ version }}.tar.gz
-    sha256: a8bb7477dc6f0ddf030c55db1e458fdc73a7e208924fa7dbbb795fcd77218901
+    sha256: 67b1376fc44f2794968ea8937e98f07ea6d5cf4ee11e40f172115ee218f16779
 
 build:
   number: 0
@@ -31,7 +31,7 @@ requirements:
     - h11
     - h2 >=3.1.0
     - hpack
-    - anyio >=4.10.0,<5.0
+    - anyio >=4.16.0,<5.0
     - priority
     - sniffio >=1.1,<2.0
     - tomli
